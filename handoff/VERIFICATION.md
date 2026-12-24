@@ -1,34 +1,29 @@
-# Verification record — release 0.1.0 (2026-12-24)
+# Verification record — release 0.2.0 (2026-12-25)
 
 ## Automated
 
-- `npm test`: 129 pass, 0 fail (run 2026-12-24 on the generated repository).
-- `check-new-demo.mjs` of the demo hub: every check passes (files, shell, discovery, languages, versions, identity, trend, trend-files, hygiene, budget).
-- Data: the count of the page's default cohort (355) equals the rows of the export that pass the count rule and name a province; the export's SHA-256 is `fc63b0ecfc299c8918be1405f93aa6d6c02ca020e4d2286e236f31df59cdd133`.
+- `npm test`: 176 pass, 0 fail (run 2026-12-25 on the generated repository).
+- `check-new-demo.mjs` of the demo hub (starter naming citymeter-shell 0.7.8): every check passes (files, shell, discovery, languages, versions, identity, trend, trend-files, hygiene, campus, budget).
+- Data: the page's default view holds every listing of the export (573); 360 of them pass the sheet's count rule. The sheet was read on 2026-12-25; the export's SHA-256 is `048d1ed3e5f142dfca9dc7057860168b493f35dc74c008612dcbfb6e17debc93`.
+- Brand marks: 164 of 179 brands; every file used has the SHA-256 the research register records for that brand id, and the bytes in the sprite have the SHA-256 the manifest records.
+- Contact data: no published file carries a telephone number, an e-mail address or a LINE account, read percent-decoded too; 22 source links are withheld for that reason.
 
 ## Rendered locally
 
-Rendered on 2026-12-24 from the files of this release in headless Chromium (Playwright). The basemap's tile host cannot be reached from the build machine, so the base map was blank and only the page's own layers drew.
-
-| View | Ready after |
-|---|---|
-| Thai, light theme, 1440 × 900 | 1.1 s |
-| English, dark theme, 1440 × 900 | 1.0 s |
-| Thai, light theme, 393 × 740 | 0.8 s |
-| English, dark theme, 393 × 740 | 1.0 s |
-| Thai, Bangkok opened by its address (`?at=BKK`), 1440 × 900 | 0.7 s |
-
-- In all five views the page became ready (slowest 1.1 s) with no console error, no failed request for one of its own files, no sideways scroll, no clipped text, no text smaller than 12 px and no notice of a missing file; the map canvas and the area context chart were on the page.
-- English pages: `window.__citymeterI18n.missing` was empty. Neighbourhood names stay Thai on the English page (the central neighbourhood registry has no English names); the language link reads “ไทย”.
-- The first finding of the Thai overview read: “ข้อค้นพบแรก 7% ของแบรนด์อยู่ใน 3 ย่านนี้ สยาม · สวนหลวง ร.9 · แจ้งวัฒนะ-ปากเกร็ด 28 9 จาก 122 แบรนด์ · 9 จาก 355 สาขา แบรนด์เฉพาะย่านมากที่สุด: แจ้งวัฒนะ-ปากเกร็ด 28 2/3 ดูทุกย่าน เปรียบเทียบย่าน”.
-- Not covered by this local render: the base map, 3D buildings and map labels (they need the tile host), touch gestures, and browsers other than Chromium.
+- 2026-12-25, headless Chromium with software WebGL, the files of this release served from a local web server beside what the sibling demos publish. The basemap's tile host is not reachable there, so the basemap itself (roads, water, context buildings) was empty.
+- Five views: Thai, light, 1440 × 900 · English, dark, 1440 × 900 · Thai, light, 393 × 740 · English, dark, 393 × 740 · Bangkok in Thai, light, 1440 × 900.
+- In all five: no error in the console, no failed request of the page's own, no sideways scroll, no clipped text, no text under 12 px, no English string missing (`window.__citymeterI18n.missing` empty), no map label that reads 0.
+- What the first view said: “573 รายการในทะเบียนวิจัย · 360 ผ่านเกณฑ์นับของชีต · 213 รอตรวจหรือไม่นับ” · “8% ของแบรนด์อยู่ใน 3 ย่านนี้ สวนหลวง ร.9 · แจ้งวัฒนะ-ปากเกร็ด 28 · สยาม 14 จาก 179 แบรนด์ · 14 จาก 573 รายการ”; in English: “573 listings in the research register · 360 pass the sheet’s count rule · 213 wait for a check or are not counted”. The legend read “ย่าน · จำนวนแบรนด์”; Bangkok: “284 รายการในทะเบียนวิจัย · 202 ผ่านเกณฑ์นับของชีต · 82 รอตรวจหรือไม่นับ”.
 
 ## Live
 
-Not recorded here yet: the byte check against the live page and the walk of the live page are written into this file after the release is published.
+- Release 0.1.0 was published on 24 December 2026; the files GitHub Pages served were compared byte for byte with the repository: 107 of 107 the same.
+- The live check of release 0.2.0 is written here after it is published.
 
 ## Not checked
 
-- Whether each outlet is open today (no field visit).
+- Whether each listing is an open shop today (no field visit).
+- Whether each brand's mark is its current one (the research register's file is taken as it is).
 - Browsers other than Chromium.
+- A mall's campus with the real building tiles: the tile host is not reachable where this release was built, so it was drawn with stand-in buildings in three demos of the kind; the first look at the real ones is on the published page.
 - The English names of brands and shops (they stay as their sources write them).
