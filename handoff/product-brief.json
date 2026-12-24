@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "1.3.0",
+  "documentType": "product-brief",
+  "productId": "citymeter-pet",
+  "productVersion": "0.1.0",
+  "updatedOn": "2026-12-24",
+  "language": "th-TH",
+  "languages": [
+    "th",
+    "en"
+  ],
+  "productName": "CityMETER · Pet",
+  "repository": "https://github.com/montri-th/pet",
+  "liveUrl": "https://montri-th.github.io/pet/",
+  "citymeterPagesUrl": "https://citymeter.pages.dev/pet/",
+  "releaseTag": "20261224-r1",
+  "delivery": {
+    "cacheTag": "?v=20261224-r1"
+  },
+  "shell": {
+    "name": "citymeter-shell",
+    "version": "0.7.7"
+  },
+  "builtFrom": {
+    "repository": "https://github.com/montri-th/opticalshops",
+    "productVersion": "0.1.9",
+    "commit": "e5bc53c002af6dfe8f55495b0e17c021c38ab008",
+    "recipe": "montri-th/CityMETER docs/new-demo/STARTER.md (archetype brand-shops)"
+  },
+  "registry": {
+    "datasetId": "research.TH.pet",
+    "datasetGroup": "Location",
+    "productDatasetId": null,
+    "codecDataset": "pet (proposal; production has no dataset of this kind yet)"
+  },
+  "request": "At the owner's request (2026-12-24): a demo web for every dataset that has a research master.",
+  "productStatement": "PRODUCT_STATEMENT.md",
+  "job": "ถ้าจะเปิดร้านและบริการสัตว์เลี้ยงที่นี่ จะอยู่ข้างใคร — see which pet store brands already stand in a neighbourhood or venue before choosing a site",
+  "rowScopes": {
+    "rows": "the focused selection: pins, counters, table",
+    "scopeRows": "filters before any area selection: the first finding's denominator, the choropleth, the charts, exclusive/shared",
+    "cohorts": {
+      "listed": 355,
+      "review": 218,
+      "default": "listed"
+    }
+  },
+  "firstAha": {
+    "rule": "share of distinct brands held by the three registry neighbourhoods with most brands (union, a brand counted once), per selection",
+    "fixtures": {
+      "areas": [
+        "CMN-TH-XE4EE678023",
+        "CMN-TH-0001",
+        "CMN-TH-623DE3BEE5"
+      ],
+      "names": [
+        "รังสิต–ฟิวเจอร์พาร์ค",
+        "สยาม",
+        "สวนหลวง ร.9"
+      ],
+      "brands": 8,
+      "totalBrands": 122,
+      "outlets": 9,
+      "totalOutlets": 355
+    },
+    "camera": "city preset (pitch 56, bearing 28) framing the three, the bottom edge above the legend (pitchedPadding)"
+  },
+  "data": {
+    "master": {
+      "title": "CityMETER Pet Thailand — Research Master",
+      "tab": "02_STORES",
+      "exportSha256": "fc63b0ecfc299c8918be1405f93aa6d6c02ca020e4d2286e236f31df59cdd133",
+      "exportedOn": "2026-12-24",
+      "rows": 573
+    },
+    "countRule": {
+      "th": "นับหนึ่งรายการต่อร้านหรือสถานบริการสัตว์เลี้ยงที่แหล่งยังระบุ ทั้งร้านสินค้า โรงพยาบาลและคลินิกสัตว์ อาบน้ำตัดขน และฝากเลี้ยง ที่ระบุจังหวัดได้ ร้านที่ติดหลายป้ายนับครั้งเดียว",
+      "en": "One count per pet store or service a source still lists — retail, animal hospitals and clinics, grooming and boarding — with a province; a place under several brands is counted once."
+    },
+    "files": {
+      "data/shops.json": "4443daf22e9f0d04ec0f5fd31d01c25b9d8395a1fd3f160ba1ba532f1b0435f8",
+      "data/neighborhoods.geojson": "c6f30a1652fc06404744eccfd38b389bed742b172b378441845b20a215871128",
+      "data/provinces.geojson": "0a8a515616bc343e7298d7c7172b47c823906bd7a07e3beee4973a2822debe69",
+      "data/venue-buildings.geojson": "84638601bdb44d335dc52ad0f62c12b438b992c42c0183cb9778393fe0fce2bb",
+      "data/brand-logos.json": "441c9787fa94d9d0b81616d7eb06fc1b1904bc81a3ce5c74c8fba97024dd8905",
+      "data/venue-logos.json": "cca92a0f51b0cce79bf5e2a31414e4e471b762bbafb9591859ba3ad7686e2e0e"
+    },
+    "counts": {
+      "records": 573,
+      "listed": 355,
+      "review": {
+        "no_province": 5,
+        "held": 198,
+        "scope": 11,
+        "closed": 3,
+        "planned": 1
+      },
+      "listedPlaced": 154,
+      "placedBy": {
+        "own": 61,
+        "host": 33,
+        "venue": 60
+      },
+      "brands": 122,
+      "provinces": 23,
+      "venues": 81,
+      "neighbourhoods": 39,
+      "listedInNeighbourhoods": 54,
+      "segments": {
+        "retail": 183,
+        "vet": 123,
+        "places": 13,
+        "care": 36
+      }
+    },
+    "checkedRange": [
+      "2026-11-04",
+      "2026-11-04"
+    ],
+    "exportedOn": "2026-12-24"
+  },
+  "areaContext": {
+    "measure": "population",
+    "kind": "pack",
+    "path": "../administrativearea/data/trend/population-pack/<CODE>.json",
+    "th": "คนในทะเบียน",
+    "en": "Registered population",
+    "rule": "context for the area, never a number of customers; no forecast; one definition per line"
+  },
+  "notPublished": [
+    "telephone numbers",
+    "street addresses",
+    "personal names",
+    "researcher notes",
+    "links into the research workspace",
+    "brand and venue logos (this release)"
+  ],
+  "limitations": [
+    "Listings are source observations (brands' and operators' own pages), not field-verified operating pet stores and services.",
+    "Coverage is what the research collected, not a census of every one of the pet stores and services in Thailand.",
+    "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+    "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
+    "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
+    "Do not infer sales, footfall, income or demand from presence."
+  ]
+}

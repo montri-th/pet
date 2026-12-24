@@ -1,0 +1,147 @@
+{
+ "registryId": "research.TH.pet",
+ "datasetKey": "pet",
+ "datasetName": "CityMETER Pet Thailand",
+ "nameTh": "สินค้าและบริการสำหรับสัตว์เลี้ยง",
+ "masterTitle": "CityMETER Pet Thailand — Research Master",
+ "tabs": {
+  "stores": "02_STORES",
+  "brands": "01_BRANDS",
+  "venues": "07_SHOPPING_CENTERS"
+ },
+ "id": {
+  "store": "outlet_id",
+  "brand": "brand_id"
+ },
+ "listed": [
+  {
+   "count_role": [
+    "source_listed_outlet_candidate",
+    "source_listed_facility",
+    "owner_reported_host_facility"
+   ]
+  }
+ ],
+ "reviewFrom": [
+  "count_role"
+ ],
+ "segments": [
+  {
+   "key": "retail",
+   "th": "ร้านอาหารและอุปกรณ์สัตว์เลี้ยง",
+   "short": "ร้านสินค้า",
+   "en": "Pet food and supplies",
+   "shortEn": "Retail",
+   "when": [
+    {
+     "segment": [
+      "01 ร้าน/บริการPetรอตรวจ",
+      "01 ร้านยา/สุขภาพPet",
+      "01 ร้านอาหาร/อุปกรณ์ Pet",
+      "01 ร้านอาหาร/อุปกรณ์ Pet (groomingยังไม่ยืนยัน)"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vet",
+   "th": "โรงพยาบาลและคลินิกสัตว์",
+   "short": "โรงพยาบาลสัตว์",
+   "en": "Animal hospitals and clinics",
+   "shortEn": "Vets",
+   "when": [
+    {
+     "segment": [
+      "03 โรงพยาบาล/คลินิกสัตว์",
+      "06 สถานพยาบาลรูปแบบเฉพาะ",
+      "06 โรงพยาบาลมหาวิทยาลัย",
+      "06 โรงพยาบาลสัตว์มหาวิทยาลัย / ภาครัฐ"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "care",
+   "th": "อาบน้ำตัดขน ฝากเลี้ยง และฝึก",
+   "short": "อาบน้ำ ฝากเลี้ยง",
+   "en": "Grooming, boarding and training",
+   "shortEn": "Care",
+   "when": [
+    {
+     "segment": [
+      "02 รูปแบบ/พอร์ตบริการเพิ่มเติม",
+      "02 อาบน้ำ/ตัดขน Pet",
+      "02 อาบน้ำตัดขน/Wellness/ฝากเลี้ยง",
+      "02 อาบน้ำตัดขน/ฝากเลี้ยง",
+      "04 ฝากเลี้ยง/ฝึก/ว่ายน้ำ/สวนเอกชน",
+      "05 บริการ Pet ภายในโรงแรมคน"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "places",
+   "th": "สวนและพื้นที่ที่รับสัตว์เลี้ยง",
+   "short": "พื้นที่รับสัตว์",
+   "en": "Parks and pet-friendly places",
+   "shortEn": "Places",
+   "when": [
+    {
+     "segment": [
+      "07 สวนสาธารณะที่รับสัตว์เลี้ยง",
+      "08 พื้นที่ Pet ของศูนย์การค้า"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "other",
+   "th": "รายการอื่นในทะเบียน",
+   "short": "อื่น ๆ",
+   "en": "Other listings",
+   "shortEn": "Other",
+   "rest": true
+  }
+ ],
+ "point": {
+  "strict": true,
+  "own": [
+   "source_published_point_not_surveyed",
+   "osm_element_matched"
+  ],
+  "host": [
+   "host_venue_linked",
+   "held_host_point_not_storefront"
+  ]
+ },
+ "venueLinks": [
+  {
+   "id": "common_retail_venue_ids",
+   "status": "common_retail_venue_link_status",
+   "ok": [
+    "source_explicit_named_host",
+    "exact_host_primary_branch_evidence"
+   ]
+  },
+  {
+   "id": "citymeter_shopping_center_id",
+   "status": "common_retail_venue_link_status",
+   "ok": [
+    "source_explicit_named_host",
+    "exact_host_primary_branch_evidence"
+   ]
+  }
+ ],
+ "personLabel": "ร้านและบริการสัตว์เลี้ยง (ไม่แสดงชื่อบุคคล)",
+ "grain": "one listing of the research master (02_STORES): a pet store or service a source lists — retail, an animal hospital or clinic, grooming or boarding — not a field-verified shopfront",
+ "countRuleTh": "นับหนึ่งรายการต่อร้านหรือสถานบริการสัตว์เลี้ยงที่แหล่งยังระบุ ทั้งร้านสินค้า โรงพยาบาลและคลินิกสัตว์ อาบน้ำตัดขน และฝากเลี้ยง ที่ระบุจังหวัดได้ ร้านที่ติดหลายป้ายนับครั้งเดียว",
+ "countRuleEn": "One count per pet store or service a source still lists — retail, animal hospitals and clinics, grooming and boarding — with a province; a place under several brands is counted once.",
+ "limitations": [
+  "Listings are source observations (brands' and operators' own pages), not field-verified operating pet stores and services.",
+  "Coverage is what the research collected, not a census of every one of the pet stores and services in Thailand.",
+  "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+  "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
+  "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
+  "Do not infer sales, footfall, income or demand from presence."
+ ]
+}
