@@ -2,8 +2,8 @@
   "schemaVersion": "1.3.0",
   "documentType": "product-brief",
   "productId": "citymeter-pet",
-  "productVersion": "0.1.0",
-  "updatedOn": "2026-12-24",
+  "productVersion": "0.2.0",
+  "updatedOn": "2026-12-25",
   "language": "th-TH",
   "languages": [
     "th",
@@ -13,13 +13,13 @@
   "repository": "https://github.com/montri-th/pet",
   "liveUrl": "https://montri-th.github.io/pet/",
   "citymeterPagesUrl": "https://citymeter.pages.dev/pet/",
-  "releaseTag": "20261224-r1",
+  "releaseTag": "20261225-r1",
   "delivery": {
-    "cacheTag": "?v=20261224-r1"
+    "cacheTag": "?v=20261225-r1"
   },
   "shell": {
     "name": "citymeter-shell",
-    "version": "0.7.7"
+    "version": "0.7.8"
   },
   "builtFrom": {
     "repository": "https://github.com/montri-th/opticalshops",
@@ -40,37 +40,66 @@
     "rows": "the focused selection: pins, counters, table",
     "scopeRows": "filters before any area selection: the first finding's denominator, the choropleth, the charts, exclusive/shared",
     "cohorts": {
-      "listed": 355,
-      "review": 218,
-      "default": "listed"
-    }
+      "all": 573,
+      "listed": 360,
+      "review": 213,
+      "default": "all"
+    },
+    "totals": "area totals, brand counts and the first finding leave out duplicates and parts of a listed place (nonAdditive)"
   },
+  "everyListing": {
+    "rule": "every listing of the research register is shown with its status (at the owner's request, release 0.2.0)",
+    "records": 573,
+    "passTheCountRule": 360,
+    "withoutAProvince": 43,
+    "outOfTotals": 0,
+    "positionNotVerified": 3
+  },
+  "areaMeasure": "brands; one brand's outlets when the filters leave exactly one brand (at the owner's request, release 0.2.0); an area at zero gets no map label",
   "firstAha": {
     "rule": "share of distinct brands held by the three registry neighbourhoods with most brands (union, a brand counted once), per selection",
     "fixtures": {
       "areas": [
-        "CMN-TH-XE4EE678023",
-        "CMN-TH-0001",
-        "CMN-TH-623DE3BEE5"
+        "CMN-TH-623DE3BEE5",
+        "CMN-TH-8ED685373B",
+        "CMN-TH-XE4EE678023"
       ],
       "names": [
-        "รังสิต–ฟิวเจอร์พาร์ค",
-        "สยาม",
-        "สวนหลวง ร.9"
+        "สวนหลวง ร.9",
+        "แจ้งวัฒนะ-ปากเกร็ด 28",
+        "รังสิต–ฟิวเจอร์พาร์ค"
       ],
-      "brands": 8,
-      "totalBrands": 122,
-      "outlets": 9,
-      "totalOutlets": 355
+      "brands": 13,
+      "totalBrands": 179,
+      "listings": 14,
+      "totalListings": 573
     },
     "camera": "city preset (pitch 56, bearing 28) framing the three, the bottom edge above the legend (pitchedPadding)"
+  },
+  "venueCampus": {
+    "rule": "a listing in a mall shows every building of the mall's checked site (at the owner's request, release 0.2.0)",
+    "module": "js/shell/venue-campus.js",
+    "ownedBy": "the shared shell (citymeter-shell 0.7.8): never edited in one repository",
+    "sites": {
+      "path": "../shoppingcenter/data/venue-sites.json",
+      "from": "CityMETER · Shopping Center",
+      "count": 394,
+      "checked": [
+        "2026-11-06",
+        "2026-12-16"
+      ]
+    },
+    "buildings": "the basemap's OpenStreetMap buildings; CityMETER's own only where OpenStreetMap has none",
+    "heights": "basemap or modelled heights, for the picture: not a measurement",
+    "notDrawn": "a shop's unit inside the mall",
+    "withoutASite": "the building the mall's own point stands in"
   },
   "data": {
     "master": {
       "title": "CityMETER Pet Thailand — Research Master",
       "tab": "02_STORES",
-      "exportSha256": "fc63b0ecfc299c8918be1405f93aa6d6c02ca020e4d2286e236f31df59cdd133",
-      "exportedOn": "2026-12-24",
+      "exportSha256": "048d1ed3e5f142dfca9dc7057860168b493f35dc74c008612dcbfb6e17debc93",
+      "exportedOn": "2026-12-25",
       "rows": 573
     },
     "countRule": {
@@ -78,46 +107,58 @@
       "en": "One count per pet store or service a source still lists — retail, animal hospitals and clinics, grooming and boarding — with a province; a place under several brands is counted once."
     },
     "files": {
-      "data/shops.json": "4443daf22e9f0d04ec0f5fd31d01c25b9d8395a1fd3f160ba1ba532f1b0435f8",
-      "data/neighborhoods.geojson": "c6f30a1652fc06404744eccfd38b389bed742b172b378441845b20a215871128",
-      "data/provinces.geojson": "0a8a515616bc343e7298d7c7172b47c823906bd7a07e3beee4973a2822debe69",
-      "data/venue-buildings.geojson": "84638601bdb44d335dc52ad0f62c12b438b992c42c0183cb9778393fe0fce2bb",
-      "data/brand-logos.json": "441c9787fa94d9d0b81616d7eb06fc1b1904bc81a3ce5c74c8fba97024dd8905",
-      "data/venue-logos.json": "cca92a0f51b0cce79bf5e2a31414e4e471b762bbafb9591859ba3ad7686e2e0e"
+      "data/shops.json": "84675d1ce49839d3741f4f75fd43c7b005fcbf06ac15443f8de4e5bedd9e1107",
+      "data/neighborhoods.geojson": "9412d06ba9339befe97b070e7a7d3d8f5d3b88d75e71be665754f202ecff792d",
+      "data/provinces.geojson": "4402ac8a11e804e19785db36f01ec362dee808b31b4ed7727f065a9a6be7cf1c",
+      "data/venue-buildings.geojson": "c7d5d755a4886d37b3378c2bf2838ae6fecccb87ad0447d804918bf997ef8ff6",
+      "data/brand-logos.json": "54ed874930e2c61e7d4ecb6f6c6447b2f7f9210edc1ed1f0739fd582c7ad1fc3",
+      "data/venue-logos.json": "6e7f2458285119d0a02f68c64555b9089a04bfcf9c3fa65c83f5c10cf0378bab",
+      "assets/brand-logos.svg": "dfb6bcfc94c6d36f4e4a3fc7de30495c9e4befcab588cf4dc94dfb0c29c8313c",
+      "assets/venue-logos.svg": "a3e20d2189b8b59408cd8a868d9b78e5713df74e557cf4bc3edac61ffa791532",
+      "assets/brand-logos-manifest.json": "ff9ccb3d8fce02eb811769fffb03b62e8a74030976d08c2ddcf925d76d8e4fed"
     },
     "counts": {
       "records": 573,
-      "listed": 355,
+      "listed": 360,
+      "waiting": 213,
+      "withProvince": 530,
+      "outOfTotals": 0,
+      "placed": 176,
+      "placedBy": {
+        "own": 64,
+        "host": 33,
+        "venue": 76,
+        "unverified": 3
+      },
+      "brands": 179,
+      "listedBrands": 122,
+      "provinces": 28,
+      "venues": 81,
+      "neighbourhoods": 39,
+      "inNeighbourhoods": 65,
+      "segments": {
+        "retail": 315,
+        "care": 72,
+        "vet": 173,
+        "places": 13
+      },
       "review": {
-        "no_province": 5,
         "held": 198,
         "scope": 11,
         "closed": 3,
         "planned": 1
-      },
-      "listedPlaced": 154,
-      "placedBy": {
-        "own": 61,
-        "host": 33,
-        "venue": 60
-      },
-      "brands": 122,
-      "provinces": 23,
-      "venues": 81,
-      "neighbourhoods": 39,
-      "listedInNeighbourhoods": 54,
-      "segments": {
-        "retail": 183,
-        "vet": 123,
-        "places": 13,
-        "care": 36
       }
+    },
+    "sourceLinksWithheld": {
+      "telephone": 2,
+      "line_id": 19,
+      "account_handle": 1
     },
     "checkedRange": [
       "2026-11-04",
       "2026-11-04"
     ],
-    "exportedOn": "2026-12-24"
+    "exportedOn": "2026-12-25"
   },
   "areaContext": {
     "measure": "population",
@@ -127,18 +168,36 @@
     "en": "Registered population",
     "rule": "context for the area, never a number of customers; no forecast; one definition per line"
   },
+  "logos": {
+    "brands": {
+      "onPage": 179,
+      "withMark": 164,
+      "ownMark": 144,
+      "markOfAnotherParty": 20,
+      "notShown": {
+        "no_file_in_register": 15
+      },
+      "spriteBytes": 1350619
+    },
+    "venues": {
+      "withMark": 35,
+      "of": 81
+    },
+    "rights": "marks belong to their owners; collecting a file is not a trademark licence"
+  },
   "notPublished": [
     "telephone numbers",
     "street addresses",
+    "e-mail addresses",
+    "LINE accounts and personal accounts, also inside a source link (the site is named instead)",
     "personal names",
     "researcher notes",
-    "links into the research workspace",
-    "brand and venue logos (this release)"
+    "links into the research workspace"
   ],
   "limitations": [
     "Listings are source observations (brands' and operators' own pages), not field-verified operating pet stores and services.",
     "Coverage is what the research collected, not a census of every one of the pet stores and services in Thailand.",
-    "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+    "A point is the one the research master selected for the listing from its source, the reference point of the place the listing stands in, or a point the master records without having selected it (drawn as “position not verified”) — never a surveyed entrance or unit.",
     "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
     "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
     "Do not infer sales, footfall, income or demand from presence."
