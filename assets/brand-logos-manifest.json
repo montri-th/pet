@@ -1,37 +1,38 @@
 {
  "version": "2026-12-25-r1",
  "createdOn": "2026-12-25",
- "count": 164,
- "files": 159,
+ "count": 160,
+ "files": 155,
  "publicationBasis": {
   "kind": "brand_identity_display_at_the_owners_request",
   "scope": "Identify brands on pins, lists and details of this demo.",
   "rightsStatement": "Brand marks remain the property of their owners. Collecting a file and showing it to identify a brand in this demo is not a trademark licence and implies no endorsement."
  },
- "rule": "Each mark is a rendition of the file the research register records for the brand (SHA-256 checked): scaled down uniformly to at most 160 px on its longer side, never enlarged, cropped, recoloured or traced; WebP or PNG, whichever is smaller; an SVG of at most 30,000 bytes is carried as it is. Backing plates: 83 on LDS surface-soft stone #E5E9E6, 63 on white #FFFFFF, 18 on dark #182327.",
- "renditionRule": "r3-side160-svg30000-q90-ceil12000",
- "masterExportSha256": "048d1ed3e5f142dfca9dc7057860168b493f35dc74c008612dcbfb6e17debc93",
+ "rule": "Each mark is a rendition of the file the research register records for the brand (SHA-256 checked): scaled down uniformly to at most 160 px on its longer side, never enlarged, recoloured or traced, and shown without the wide blank margin some files keep round a small mark (19 files; the box shown is in the manifest, no pixel of a mark is cut); WebP or PNG, whichever is smaller; an SVG of at most 30,000 bytes is carried as it is. Backing plates: 83 on LDS surface-soft stone #E5E9E6, 61 on white #FFFFFF, 16 on dark #182327.",
+ "renditionRule": "r5-side160-svg30000-q90-ceil12000",
+ "masterExportSha256": "4d936ef44c1344288d94b93b9d406c0c5dac3ded35f68a34f6a47673a5507478",
  "outputs": [
   {
    "path": "assets/brand-logos.svg",
-   "sha256": "dfb6bcfc94c6d36f4e4a3fc7de30495c9e4befcab588cf4dc94dfb0c29c8313c",
-   "bytes": 1350619,
-   "symbols": 159
+   "sha256": "0def9a5dcdb68c820c1ca6e83b9df2e64face7fbdef751ae978d6911255f1a62",
+   "bytes": 1337373,
+   "symbols": 155
   }
  ],
  "coverage": {
   "brandsOnPage": 179,
   "brandsInRegisterTab": 179,
-  "marksShown": 164,
-  "ownMark": 144,
+  "marksShown": 160,
+  "ownMark": 140,
   "otherPartyMark": 20,
   "byRole": {
-   "brand": 144,
+   "brand": 140,
    "parent": 14,
    "shared_banner": 6
   },
   "notShown": {
-   "no_file_in_register": 15
+   "no_file_in_register": 15,
+   "picture_shows_contact": 4
   },
   "brandsWithoutRegisterRow": 0,
   "registerBrandsWithoutListing": 67,
@@ -159,13 +160,19 @@
    "originalMime": "image/jpeg",
    "originalWidth": 720,
    "originalHeight": 720,
-   "renditionSHA256": "8d2f16d6094ddeb0c1638cef3dae1ec981ac803294edb86037c11bf8cac4d8d2",
-   "renditionBytes": 2422,
+   "renditionSHA256": "52ad9d7c102e9460720d70b97f0481dda2e7e27f60b4bbb782d9dba44e5cf8f7",
+   "renditionBytes": 3912,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 81,
    "rendition": "scaled",
    "encoding": "lossy-q90",
+   "shownBox": [
+    117,
+    237,
+    603,
+    482
+   ],
    "symbols": [
     {
      "id": "logo-0b89642ed203c951-w",
@@ -350,34 +357,6 @@
    ]
   },
   {
-   "originalSHA256": "1313d3d98cf5eb9a2e90c45f44d8bf739971b1fea23ba084eff2d18a3fedcbee",
-   "originalBytes": 16946,
-   "originalMime": "image/png",
-   "originalWidth": 200,
-   "originalHeight": 200,
-   "renditionSHA256": "6ca15f5336de8aeb966ec59357f843a11b3438ad2160beec3889f0b0c2264ffe",
-   "renditionBytes": 13052,
-   "renditionMime": "image/webp",
-   "renditionWidth": 160,
-   "renditionHeight": 160,
-   "rendition": "scaled",
-   "encoding": "lossless",
-   "symbols": [
-    {
-     "id": "logo-1313d3d98cf5eb9a-d",
-     "file": "assets/brand-logos.svg",
-     "background": "#182327",
-     "backgroundBasis": "register_dark_surface"
-    }
-   ],
-   "brands": [
-    {
-     "id": "BR-38241f331efe5e47",
-     "role": "brand"
-    }
-   ]
-  },
-  {
    "originalSHA256": "149b27180d03feb8daa01c92021d44a174061dd15641b9b2d0f708f0f69750aa",
    "originalBytes": 43379,
    "originalMime": "image/png",
@@ -485,34 +464,6 @@
    "brands": [
     {
      "id": "BR-e57196d115e1fefd",
-     "role": "brand"
-    }
-   ]
-  },
-  {
-   "originalSHA256": "19a093f6fd1c90b98d6473fa1520ba78bef2115e9e3389bc9a9d99910ed89e62",
-   "originalBytes": 25069,
-   "originalMime": "image/jpeg",
-   "originalWidth": 250,
-   "originalHeight": 250,
-   "renditionSHA256": "dc971d357d0a98353385c453782805458d416779330ad197318c142247fed70c",
-   "renditionBytes": 8014,
-   "renditionMime": "image/webp",
-   "renditionWidth": 160,
-   "renditionHeight": 160,
-   "rendition": "scaled",
-   "encoding": "lossy-q90",
-   "symbols": [
-    {
-     "id": "logo-19a093f6fd1c90b9-w",
-     "file": "assets/brand-logos.svg",
-     "background": "#FFFFFF",
-     "backgroundBasis": "opaque_white_edge"
-    }
-   ],
-   "brands": [
-    {
-     "id": "BR-d6e7e3bc67f37037",
      "role": "brand"
     }
    ]
@@ -658,34 +609,6 @@
    ]
   },
   {
-   "originalSHA256": "1f9e0df3f95d85983621cc7a9ab4052ebe28141ebbf93e3865c38eb60b6128a2",
-   "originalBytes": 8236,
-   "originalMime": "image/jpeg",
-   "originalWidth": 530,
-   "originalHeight": 212,
-   "renditionSHA256": "178f5110bcf126a11d9ea5a06c385183c13feb7fbf5fc49ca6ef0e765c648b4b",
-   "renditionBytes": 1606,
-   "renditionMime": "image/webp",
-   "renditionWidth": 160,
-   "renditionHeight": 64,
-   "rendition": "scaled",
-   "encoding": "lossy-q90",
-   "symbols": [
-    {
-     "id": "logo-1f9e0df3f95d8598-w",
-     "file": "assets/brand-logos.svg",
-     "background": "#FFFFFF",
-     "backgroundBasis": "opaque_white_edge"
-    }
-   ],
-   "brands": [
-    {
-     "id": "BR-12459dba3548ed65",
-     "role": "brand"
-    }
-   ]
-  },
-  {
    "originalSHA256": "205fdcc4a111a7b2435717466a03f424ff81c6d4dbd7fa431175b94fcd687646",
    "originalBytes": 1455,
    "originalMime": "image/png",
@@ -807,13 +730,19 @@
    "originalMime": "image/jpeg",
    "originalWidth": 720,
    "originalHeight": 720,
-   "renditionSHA256": "d9b24ac7345f9f07f5aa049f498408f2eb74ce95f8226b5b2abf061e5c8426ac",
-   "renditionBytes": 4136,
+   "renditionSHA256": "840b9b182b40ce9f48eb409035acaa61d690357a9e4a5d57f4ce80ffcc650aa3",
+   "renditionBytes": 4450,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 103,
    "rendition": "scaled",
    "encoding": "lossy-q90",
+   "shownBox": [
+    34,
+    151,
+    686,
+    570
+   ],
    "symbols": [
     {
      "id": "logo-25bc8334d7ff800c-w",
@@ -835,13 +764,19 @@
    "originalMime": "image/jpeg",
    "originalWidth": 720,
    "originalHeight": 642,
-   "renditionSHA256": "1fc0e10d1bfd9138f6a3ac9639be17c2c69d6b65c02c5d08f3b96beee1f84b44",
-   "renditionBytes": 1758,
+   "renditionSHA256": "c5e9dc6c876d6985dc0dac8618f636faefa8c1bb4d46003de002acb80f81dadd",
+   "renditionBytes": 2274,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 143,
+   "renditionHeight": 105,
    "rendition": "scaled",
    "encoding": "lossy-q90",
+   "shownBox": [
+    60,
+    134,
+    642,
+    516
+   ],
    "symbols": [
     {
      "id": "logo-25ed7a189631d707-w",
@@ -1143,13 +1078,19 @@
    "originalMime": "image/png",
    "originalWidth": 1000,
    "originalHeight": 1000,
-   "renditionSHA256": "1acee89b10cdf710b885e120d3afe9f4c9f69bad82f0de9b8a716dfe74ed20bf",
-   "renditionBytes": 7206,
+   "renditionSHA256": "6c44a17899590ddf3fc073e69879009fb4c86fe525691107198e6ab75480f940",
+   "renditionBytes": 7796,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 137,
    "rendition": "scaled",
-   "encoding": "lossless",
+   "encoding": "lossy-q90",
+   "shownBox": [
+    207,
+    98,
+    794,
+    599
+   ],
    "symbols": [
     {
      "id": "logo-36954f0ea7623d9a-s",
@@ -1622,34 +1563,6 @@
    ]
   },
   {
-   "originalSHA256": "4dd305d062046715aa3bafbbee6d951a9669ba0e06ce60e0c4db15c7503f9dff",
-   "originalBytes": 71444,
-   "originalMime": "image/jpeg",
-   "originalWidth": 1200,
-   "originalHeight": 630,
-   "renditionSHA256": "0fbd740f05e6ff1a600deb1fe1d7be55a3a6b85289b852f842b4efbd9dcc4344",
-   "renditionBytes": 2592,
-   "renditionMime": "image/webp",
-   "renditionWidth": 160,
-   "renditionHeight": 84,
-   "rendition": "scaled",
-   "encoding": "lossy-q90",
-   "symbols": [
-    {
-     "id": "logo-4dd305d062046715-s",
-     "file": "assets/brand-logos.svg",
-     "background": "#E5E9E6",
-     "backgroundBasis": "default"
-    }
-   ],
-   "brands": [
-    {
-     "id": "BR-bbda1a67a613440c",
-     "role": "brand"
-    }
-   ]
-  },
-  {
    "originalSHA256": "4e0a58fd22d86adc5bda0d93e5041490f12aacb4d0bbb52979b7372242be7278",
    "originalBytes": 16635,
    "originalMime": "image/png",
@@ -1767,13 +1680,19 @@
    "originalMime": "image/webp",
    "originalWidth": 1920,
    "originalHeight": 1920,
-   "renditionSHA256": "6276c68acdccf7d11bee7abd9259ecb5da3a61d35ccc4840525582a9e80f74b8",
-   "renditionBytes": 8486,
+   "renditionSHA256": "7e49313882014850fce08f1ff0406d2d98bf39e8674c64f6bdd0bf14f4bb950d",
+   "renditionBytes": 12328,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 118,
    "rendition": "scaled",
    "encoding": "lossy-q90",
+   "shownBox": [
+    264,
+    377,
+    1736,
+    1465
+   ],
    "symbols": [
     {
      "id": "logo-5697e753797dbbd6-s",
@@ -1935,13 +1854,19 @@
    "originalMime": "image/jpeg",
    "originalWidth": 720,
    "originalHeight": 720,
-   "renditionSHA256": "77637dccb58ed8b21d22b41d5b1893a82418b18f2b55c722bb257dfde5450740",
-   "renditionBytes": 2262,
+   "renditionSHA256": "a175a258311628fc9c3adf4242a7b42daa16726de93f02d7c02069044d2bc68f",
+   "renditionBytes": 3184,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 71,
    "rendition": "scaled",
    "encoding": "lossy-q90",
+   "shownBox": [
+    97,
+    244,
+    621,
+    477
+   ],
    "symbols": [
     {
      "id": "logo-6b1dbbf3742e0970-w",
@@ -2047,13 +1972,19 @@
    "originalMime": "image/jpeg",
    "originalWidth": 720,
    "originalHeight": 720,
-   "renditionSHA256": "d35acc2dd632a1dcde460b77f1186ab77b9535d6f411fa2fe71ba0e906999d73",
-   "renditionBytes": 1468,
+   "renditionSHA256": "43dceb4a067555dc578d34a01765ebc5e5b9fb7bd37f11e8c890c47ceffe180c",
+   "renditionBytes": 1552,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 44,
    "rendition": "scaled",
    "encoding": "lossy-q90",
+   "shownBox": [
+    10,
+    248,
+    713,
+    443
+   ],
    "symbols": [
     {
      "id": "logo-705682dac49d0c4e-w",
@@ -2271,13 +2202,19 @@
    "originalMime": "image/jpeg",
    "originalWidth": 720,
    "originalHeight": 720,
-   "renditionSHA256": "cca39a104a94a3a2db483327bd652c093e903b42695ccee65454103294752f96",
-   "renditionBytes": 2292,
+   "renditionSHA256": "503c2981b46e30638ce5d271dcaee3bfe9c98d5dcab7c634dfd86db3c5d44dec",
+   "renditionBytes": 2948,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 139,
    "rendition": "scaled",
    "encoding": "lossy-q90",
+   "shownBox": [
+    77,
+    128,
+    626,
+    606
+   ],
    "symbols": [
     {
      "id": "logo-80b3692a5edb9e15-w",
@@ -2299,13 +2236,19 @@
    "originalMime": "image/webp",
    "originalWidth": 191,
    "originalHeight": 190,
-   "renditionSHA256": "4e9fecbb2579d75ae1affbd3cc71dd2dde2c28b26b793dd12469dcfcfac07c85",
-   "renditionBytes": 2760,
+   "renditionSHA256": "2d3c79ba5fd4fd25f5e3d774235c2356b93060817453f1240814b8125e3ad3d8",
+   "renditionBytes": 2734,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 159,
+   "renditionHeight": 70,
    "rendition": "scaled",
    "encoding": "lossy-q90",
+   "shownBox": [
+    0,
+    56,
+    191,
+    139
+   ],
    "symbols": [
     {
      "id": "logo-815dffbbeff776f1-w",
@@ -2467,13 +2410,19 @@
    "originalMime": "image/png",
    "originalWidth": 152,
    "originalHeight": 152,
-   "renditionSHA256": "3b5cd21f7f3bad291dc53545ab529bfa4fdea642e411a5845d18a91e52bdb252",
-   "renditionBytes": 5452,
+   "renditionSHA256": "cb471aa6af82c001099d3ed429782af2894fc0767671ad5c84e1b795acacd345",
+   "renditionBytes": 5434,
    "renditionMime": "image/webp",
-   "renditionWidth": 152,
-   "renditionHeight": 152,
+   "renditionWidth": 116,
+   "renditionHeight": 64,
    "rendition": "reencoded",
    "encoding": "lossless",
+   "shownBox": [
+    18,
+    44,
+    134,
+    108
+   ],
    "symbols": [
     {
      "id": "logo-8824710ca37a3e7c-w",
@@ -2607,13 +2556,19 @@
    "originalMime": "image/jpeg",
    "originalWidth": 720,
    "originalHeight": 720,
-   "renditionSHA256": "e91fc54ae79eee6ca56399b733cf733b89b36692177678781465e04bd9cb2bae",
-   "renditionBytes": 3288,
+   "renditionSHA256": "4d9ff05a1094f83d4b82386a33a52a3d59f4a491e676e97c601946d788f459e9",
+   "renditionBytes": 3892,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 106,
    "rendition": "scaled",
    "encoding": "lossy-q90",
+   "shownBox": [
+    37,
+    128,
+    712,
+    575
+   ],
    "symbols": [
     {
      "id": "logo-97b0079229144c59-w",
@@ -3139,19 +3094,25 @@
    "originalMime": "image/png",
    "originalWidth": 1583,
    "originalHeight": 1110,
-   "renditionSHA256": "7894eb1a14418384d183e3e0001f9bbf7b558b1a3b45329e18daffa2d8e50dc3",
-   "renditionBytes": 10218,
+   "renditionSHA256": "edc3af4a6686bf44f89fbfa6ea16b04833aed5a64b774e2095aaaa58460958ab",
+   "renditionBytes": 10318,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 112,
+   "renditionHeight": 120,
    "rendition": "scaled",
-   "encoding": "lossless",
+   "encoding": "lossy-q90",
+   "shownBox": [
+    285,
+    159,
+    1244,
+    878
+   ],
    "symbols": [
     {
-     "id": "logo-b865e67a9570c2c1-d",
+     "id": "logo-b865e67a9570c2c1-s",
      "file": "assets/brand-logos.svg",
-     "background": "#182327",
-     "backgroundBasis": "light_artwork_measured"
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
     }
    ],
    "brands": [
@@ -3339,13 +3300,19 @@
    "originalMime": "image/jpeg",
    "originalWidth": 200,
    "originalHeight": 200,
-   "renditionSHA256": "b92c3c65a52071141f9d6253e98f2497fadd24d14fafc161ac606420c4cf56e4",
-   "renditionBytes": 4808,
+   "renditionSHA256": "ec0bb9d6e2de4e160d8749544f9f8f4b176c0907fe062756cd757ee275c881ea",
+   "renditionBytes": 5038,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 105,
    "rendition": "scaled",
    "encoding": "lossy-q90",
+   "shownBox": [
+    7,
+    25,
+    200,
+    152
+   ],
    "symbols": [
     {
      "id": "logo-c03e08a5adac9bf4-w",
@@ -3423,13 +3390,19 @@
    "originalMime": "image/jpeg",
    "originalWidth": 959,
    "originalHeight": 960,
-   "renditionSHA256": "c55a9c9a58e7e589727f5b4264138614b48de6f9cb99a452a677e04c3bd1b22a",
-   "renditionBytes": 4050,
+   "renditionSHA256": "c583a411fee4f29e8fe001c74720d5b339f4fa6a049707eabe3aa5b50e056039",
+   "renditionBytes": 5752,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 134,
    "rendition": "scaled",
    "encoding": "lossy-q90",
+   "shownBox": [
+    144,
+    202,
+    839,
+    784
+   ],
    "symbols": [
     {
      "id": "logo-c56ccc210851c344-w",
@@ -3567,13 +3540,19 @@
    "originalMime": "image/png",
    "originalWidth": 3023,
    "originalHeight": 1781,
-   "renditionSHA256": "23b86b3d9aab6d2137143c554a59f3d04d7be4afc670e1e6c18206fdbac90108",
-   "renditionBytes": 6928,
+   "renditionSHA256": "fcc92a5ce3451a13a4037f6d4d7bbfe2572e3e6cf3d261b94fcdee818d7688f4",
+   "renditionBytes": 8614,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 94,
+   "renditionHeight": 77,
    "rendition": "scaled",
    "encoding": "lossless",
+   "shownBox": [
+    291,
+    308,
+    2730,
+    1475
+   ],
    "symbols": [
     {
      "id": "logo-d079ea5c45049a5c-s",
@@ -3595,13 +3574,19 @@
    "originalMime": "image/jpeg",
    "originalWidth": 720,
    "originalHeight": 720,
-   "renditionSHA256": "747787b0ce9424cba14c5988a0c23b25acc89cd14dcba13bd327f9d72db86a40",
-   "renditionBytes": 2958,
+   "renditionSHA256": "ce598da3f141105f4e35c3dc6d97e8966c018e018fe70aad9eaf0b885d000034",
+   "renditionBytes": 4202,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 133,
    "rendition": "scaled",
    "encoding": "lossy-q90",
+   "shownBox": [
+    89,
+    95,
+    621,
+    536
+   ],
    "symbols": [
     {
      "id": "logo-d2403cd84a1f91e4-w",
@@ -4183,13 +4168,19 @@
    "originalMime": "image/png",
    "originalWidth": 3840,
    "originalHeight": 3839,
-   "renditionSHA256": "81f133c133f6bb27eb6819d52ff52e314042e6168b6b5f3faa1fe08381a192ec",
-   "renditionBytes": 5370,
+   "renditionSHA256": "426c4a0add28e31bfa910d5f59dfafc3a027d970ce00a0a28fd46873f3e57491",
+   "renditionBytes": 5866,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 85,
    "rendition": "scaled",
    "encoding": "lossless",
+   "shownBox": [
+    115,
+    955,
+    3726,
+    2884
+   ],
    "symbols": [
     {
      "id": "logo-ea732eaae805aab0-s",
@@ -4267,13 +4258,19 @@
    "originalMime": "image/webp",
    "originalWidth": 200,
    "originalHeight": 200,
-   "renditionSHA256": "11fe7582713682e16719a356d4b0ba25866325a35c8cb30569ae2c3d493dc8dd",
-   "renditionBytes": 3832,
+   "renditionSHA256": "254cac4033b3799ad8417c700ac79119acb8ec886cd160fead05ebc53c1b9f03",
+   "renditionBytes": 5170,
    "renditionMime": "image/webp",
-   "renditionWidth": 160,
-   "renditionHeight": 160,
-   "rendition": "scaled",
+   "renditionWidth": 136,
+   "renditionHeight": 129,
+   "rendition": "reencoded",
    "encoding": "lossy-q90",
+   "shownBox": [
+    32,
+    30,
+    168,
+    159
+   ],
    "symbols": [
     {
      "id": "logo-efca9332fa5fdfed-w",
@@ -4351,13 +4348,19 @@
    "originalMime": "image/png",
    "originalWidth": 3300,
    "originalHeight": 2550,
-   "renditionSHA256": "cbd87b7a45fb2c0bf3a621c777344da0d0eda1f3370a6a96c830855c1bc4a940",
-   "renditionBytes": 5402,
+   "renditionSHA256": "718b05855d793a0a4f7c0f6a97b4f8ede8d118f6a06b740a1b748edafb86bf2a",
+   "renditionBytes": 6016,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 124,
+   "renditionHeight": 68,
    "rendition": "scaled",
    "encoding": "lossless",
+   "shownBox": [
+    246,
+    492,
+    3300,
+    1799
+   ],
    "symbols": [
     {
      "id": "logo-f57992ef00b81c09-s",
@@ -4516,6 +4519,12 @@
  ],
  "notShown": [
   {
+   "id": "BR-12459dba3548ed65",
+   "reason": "picture_shows_contact",
+   "status": "collected",
+   "sha256": "1f9e0df3f95d85983621cc7a9ab4052ebe28141ebbf93e3865c38eb60b6128a2"
+  },
+  {
    "id": "BR-fa5c244d2bad05ab",
    "reason": "no_file_in_register",
    "status": "not_found"
@@ -4579,6 +4588,24 @@
    "id": "BR-142f3c404b452850",
    "reason": "no_file_in_register",
    "status": "not_found"
+  },
+  {
+   "id": "BR-bbda1a67a613440c",
+   "reason": "picture_shows_contact",
+   "status": "collected",
+   "sha256": "4dd305d062046715aa3bafbbee6d951a9669ba0e06ce60e0c4db15c7503f9dff"
+  },
+  {
+   "id": "BR-d6e7e3bc67f37037",
+   "reason": "picture_shows_contact",
+   "status": "collected",
+   "sha256": "19a093f6fd1c90b98d6473fa1520ba78bef2115e9e3389bc9a9d99910ed89e62"
+  },
+  {
+   "id": "BR-38241f331efe5e47",
+   "reason": "picture_shows_contact",
+   "status": "collected",
+   "sha256": "1313d3d98cf5eb9a2e90c45f44d8bf739971b1fea23ba084eff2d18a3fedcbee"
   },
   {
    "id": "BR-11cc2245e1e98359",
