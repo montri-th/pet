@@ -1,6 +1,6 @@
 {
   "name": "citymeter-pet",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "private": true,
   "type": "module",
   "description": "CityMETER · Pet — neighbourhood-first map of pet stores and services in Thailand: brands, venues and the central neighbourhood registry",
