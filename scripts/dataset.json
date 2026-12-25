@@ -13,6 +13,7 @@
   "store": "outlet_id",
   "brand": "brand_id"
  },
+ "venueLinkReviewed": "candidate_confirmed_by_citymeter_review",
  "listed": [
   {
    "count_role": [
@@ -128,7 +129,10 @@
    "status": "common_retail_venue_link_status",
    "ok": [
     "source_explicit_named_host",
-    "exact_host_primary_branch_evidence"
+    "exact_host_primary_branch_evidence",
+    "exact_host_identity_point_pending",
+    "named_host_retail_point_pending",
+    "candidate_confirmed_by_citymeter_review"
    ]
   },
   {
@@ -163,7 +167,13 @@
    "values": [
     "dark"
    ]
-  }
+  },
+  "pictureShowsContact": [
+   "1313d3d98cf5eb9a2e90c45f44d8bf739971b1fea23ba084eff2d18a3fedcbee",
+   "19a093f6fd1c90b98d6473fa1520ba78bef2115e9e3389bc9a9d99910ed89e62",
+   "1f9e0df3f95d85983621cc7a9ab4052ebe28141ebbf93e3865c38eb60b6128a2",
+   "4dd305d062046715aa3bafbbee6d951a9669ba0e06ce60e0c4db15c7503f9dff"
+  ]
  },
  "personLabel": "ร้านและบริการสัตว์เลี้ยง (ไม่แสดงชื่อบุคคล)",
  "grain": "one listing of the research master (02_STORES): a pet store or service a source lists — retail, an animal hospital or clinic, grooming or boarding — not a field-verified shopfront",

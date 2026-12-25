@@ -2,7 +2,7 @@
   "schemaVersion": "1.3.0",
   "documentType": "product-brief",
   "productId": "citymeter-pet",
-  "productVersion": "0.2.0",
+  "productVersion": "0.2.1",
   "updatedOn": "2026-12-25",
   "language": "th-TH",
   "languages": [
@@ -13,9 +13,9 @@
   "repository": "https://github.com/montri-th/pet",
   "liveUrl": "https://montri-th.github.io/pet/",
   "citymeterPagesUrl": "https://citymeter.pages.dev/pet/",
-  "releaseTag": "20261225-r1",
+  "releaseTag": "20261225-r2",
   "delivery": {
-    "cacheTag": "?v=20261225-r1"
+    "cacheTag": "?v=20261225-r2"
   },
   "shell": {
     "name": "citymeter-shell",
@@ -94,11 +94,66 @@
     "notDrawn": "a shop's unit inside the mall",
     "withoutASite": "the building the mall's own point stands in"
   },
+  "venueLinks": {
+    "rule": "by venue id, only where the research register records the link as confirmed; never a candidate, never a name",
+    "listings": 114,
+    "passTheCountRule": 98,
+    "confirmedByTheReviewOfPublicTenantRosters": 1,
+    "onTheVenuesReferencePoint": 78,
+    "venues": 85
+  },
+  "changes": {
+    "from": "0.2.0",
+    "sheetReadOn": [
+      "2026-12-25",
+      "2026-12-25"
+    ],
+    "figures": {
+      "inVenue": [
+        110,
+        114
+      ],
+      "listedInVenue": [
+        94,
+        98
+      ],
+      "venues": [
+        81,
+        85
+      ],
+      "noPoint": [
+        397,
+        396
+      ],
+      "listedNoPoint": [
+        203,
+        202
+      ],
+      "marks": [
+        164,
+        160
+      ],
+      "venueMarks": [
+        35,
+        36
+      ]
+    },
+    "kindOfSourceCorrected": {
+      "keptBySomebodyElse": 27,
+      "distributorsListOfDealers": 0
+    },
+    "ownPointFarFromTheVenue": 1,
+    "marks": {
+      "marginLeftOut": 19,
+      "notUsedBecauseThePictureShowsATelephoneNumber": 4
+    },
+    "byReview": 1
+  },
   "data": {
     "master": {
       "title": "CityMETER Pet Thailand — Research Master",
       "tab": "02_STORES",
-      "exportSha256": "048d1ed3e5f142dfca9dc7057860168b493f35dc74c008612dcbfb6e17debc93",
+      "exportSha256": "4d936ef44c1344288d94b93b9d406c0c5dac3ded35f68a34f6a47673a5507478",
       "exportedOn": "2026-12-25",
       "rows": 573
     },
@@ -107,15 +162,15 @@
       "en": "One count per pet store or service a source still lists — retail, animal hospitals and clinics, grooming and boarding — with a province; a place under several brands is counted once."
     },
     "files": {
-      "data/shops.json": "84675d1ce49839d3741f4f75fd43c7b005fcbf06ac15443f8de4e5bedd9e1107",
-      "data/neighborhoods.geojson": "9412d06ba9339befe97b070e7a7d3d8f5d3b88d75e71be665754f202ecff792d",
-      "data/provinces.geojson": "4402ac8a11e804e19785db36f01ec362dee808b31b4ed7727f065a9a6be7cf1c",
-      "data/venue-buildings.geojson": "c7d5d755a4886d37b3378c2bf2838ae6fecccb87ad0447d804918bf997ef8ff6",
-      "data/brand-logos.json": "54ed874930e2c61e7d4ecb6f6c6447b2f7f9210edc1ed1f0739fd582c7ad1fc3",
-      "data/venue-logos.json": "6e7f2458285119d0a02f68c64555b9089a04bfcf9c3fa65c83f5c10cf0378bab",
-      "assets/brand-logos.svg": "dfb6bcfc94c6d36f4e4a3fc7de30495c9e4befcab588cf4dc94dfb0c29c8313c",
-      "assets/venue-logos.svg": "a3e20d2189b8b59408cd8a868d9b78e5713df74e557cf4bc3edac61ffa791532",
-      "assets/brand-logos-manifest.json": "ff9ccb3d8fce02eb811769fffb03b62e8a74030976d08c2ddcf925d76d8e4fed"
+      "data/shops.json": "2890505f0c8541bca448c2b4758ff361feb511266e4817391d6addc68cf1f935",
+      "data/neighborhoods.geojson": "5710054c8d9d9724b4ba763494eac235fa6ec040877bbf92097f70be7eb004b2",
+      "data/provinces.geojson": "136ca280e53e42bd6b2bf97ef927f52952c6b7e1fe2c97560d46d94c942562b4",
+      "data/venue-buildings.geojson": "c098c1d2a6d92cb8731af5334f36190949ef847e54b970cde0429b7be92114a1",
+      "data/brand-logos.json": "a4073ebb800125b3206038d3e02b3d44b8caf0b155dbad1b8d0e8dc23e8e38d1",
+      "data/venue-logos.json": "a3c212baf1d868d3b464f7c23fa1eb8bb84d301e6c0429c95bcf6c1f046fbc45",
+      "assets/brand-logos.svg": "0def9a5dcdb68c820c1ca6e83b9df2e64face7fbdef751ae978d6911255f1a62",
+      "assets/venue-logos.svg": "547b1bd1c64bd897d64ce9cca23864a55373e2341da4aca1157605af62b4ca4b",
+      "assets/brand-logos-manifest.json": "e87dd99d7edfebfc6a7c34366331a84f7754b0ad217858ba15240438c074cace"
     },
     "counts": {
       "records": 573,
@@ -123,17 +178,17 @@
       "waiting": 213,
       "withProvince": 530,
       "outOfTotals": 0,
-      "placed": 176,
+      "placed": 177,
       "placedBy": {
         "own": 64,
-        "host": 33,
-        "venue": 76,
+        "host": 32,
+        "venue": 78,
         "unverified": 3
       },
       "brands": 179,
       "listedBrands": 122,
       "provinces": 28,
-      "venues": 81,
+      "venues": 85,
       "neighbourhoods": 39,
       "inNeighbourhoods": 65,
       "segments": {
@@ -171,17 +226,19 @@
   "logos": {
     "brands": {
       "onPage": 179,
-      "withMark": 164,
-      "ownMark": 144,
+      "withMark": 160,
+      "ownMark": 140,
       "markOfAnotherParty": 20,
       "notShown": {
-        "no_file_in_register": 15
+        "no_file_in_register": 15,
+        "picture_shows_contact": 4
       },
-      "spriteBytes": 1350619
+      "marginLeftOut": 19,
+      "spriteBytes": 1337373
     },
     "venues": {
-      "withMark": 35,
-      "of": 81
+      "withMark": 36,
+      "of": 85
     },
     "rights": "marks belong to their owners; collecting a file is not a trademark licence"
   },
