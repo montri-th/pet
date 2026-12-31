@@ -1,0 +1,32 @@
+{
+ "schema": "citymeter-brand-groups/1",
+ "asOf": "2026-12-30",
+ "source": {
+  "th": "ชีตวิจัยบริษัทแม่ของแบรนด์ ทีมวิจัย Landometer อ่าน 30 ธ.ค. 2569 แต่ละแบรนด์มีหน้าอ้างอิงที่ผู้อ่านคนที่สองเปิดแล้วพบข้อความนั้น",
+  "en": "Research sheet of brands’ parent companies, Landometer research team, read 30 Dec 2026; each brand has a page where a second reader found it said"
+ },
+ "brands": 3,
+ "groups": {
+  "BR-2f690fa640d02744": {
+   "group": "Metta Animal Hospital",
+   "th": "โรงพยาบาลสัตว์เมตตา",
+   "basis": "official page",
+   "source": "Mzoo Petmall",
+   "url": "https://mzoopetmall.com/about-2/"
+  },
+  "BR-7c51567e1add84fe": {
+   "group": "Central Group",
+   "th": "กลุ่มเซ็นทรัล",
+   "basis": "other page",
+   "source": "centralretail.com",
+   "url": "https://www.centralretail.com/en/brands/118/pet-n-me"
+  },
+  "BR-daa0610b7ed31318": {
+   "group": "Charoen Pokphand Group",
+   "th": "เครือเจริญโภคภัณฑ์",
+   "basis": "other page",
+   "source": "blockdit.com",
+   "url": "https://www.blockdit.com/posts/6267c775ccc458138ccd3ebe"
+  }
+ }
+}
