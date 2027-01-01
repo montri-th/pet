@@ -2,7 +2,7 @@
   "schemaVersion": "1.3.0",
   "documentType": "product-brief",
   "productId": "citymeter-pet",
-  "productVersion": "0.3.10",
+  "productVersion": "0.3.11",
   "updatedOn": "2027-01-01",
   "language": "th-TH",
   "languages": [
@@ -13,13 +13,13 @@
   "repository": "https://github.com/montri-th/pet",
   "liveUrl": "https://montri-th.github.io/pet/",
   "citymeterPagesUrl": "https://citymeter.pages.dev/pet/",
-  "releaseTag": "20270101-r1",
+  "releaseTag": "20270101-r4",
   "delivery": {
-    "cacheTag": "?v=20270101-r1"
+    "cacheTag": "?v=20270101-r4"
   },
   "shell": {
     "name": "citymeter-shell",
-    "version": "0.14.0"
+    "version": "0.15.0"
   },
   "builtFrom": {
     "repository": "https://github.com/montri-th/opticalshops",
@@ -40,18 +40,18 @@
     "rows": "the focused selection: pins, counters, table",
     "scopeRows": "filters before any area selection: the first finding's denominator, the choropleth, the charts, exclusive/shared",
     "cohorts": {
-      "all": 573,
-      "listed": 360,
-      "review": 213,
+      "all": 883,
+      "listed": 492,
+      "review": 391,
       "default": "all"
     },
     "totals": "area totals, brand counts and the first finding leave out duplicates and parts of a listed place (nonAdditive)"
   },
   "everyListing": {
     "rule": "every listing of the research register is shown with its status (at the owner's request, release 0.2.0)",
-    "records": 573,
-    "passTheCountRule": 360,
-    "withoutAProvince": 43,
+    "records": 883,
+    "passTheCountRule": 492,
+    "withoutAProvince": 59,
     "outOfTotals": 0,
     "positionNotVerified": 3
   },
@@ -66,10 +66,10 @@
       "read": "one province at a time, when it is opened"
     },
     "listings": {
-      "withProvince": 530,
-      "withDistrict": 174,
-      "withSubdistrict": 174,
-      "withoutAUsablePoint": 356,
+      "withProvince": 824,
+      "withDistrict": 457,
+      "withSubdistrict": 457,
+      "withoutAUsablePoint": 366,
       "pointInAnotherDistrict": 0,
       "pointOutsideTheOutlines": 0
     }
@@ -95,27 +95,27 @@
       "names": [
         "Bangkok",
         "Nonthaburi",
-        "Samut Prakan"
+        "Chiang Mai"
       ],
-      "listings": 377,
-      "totalListings": 573
+      "listings": 508,
+      "totalListings": 883
     },
     "rule": "share of distinct brands held by the three registry neighbourhoods with most brands (union, a brand counted once), per selection; under 25 % the three provinces with most listings",
     "fixtures": {
       "areas": [
         "CMN-TH-623DE3BEE5",
-        "CMN-TH-8ED685373B",
-        "CMN-TH-XE4EE678023"
+        "CMN-TH-636BC89A7A",
+        "CMN-TH-D217F88A24"
       ],
       "names": [
         "สวนหลวง ร.9",
-        "แจ้งวัฒนะ-ปากเกร็ด 28",
-        "รังสิต–ฟิวเจอร์พาร์ค"
+        "วงแหวนรามอินทรา",
+        "อีสต์วิลล์–โลตัสรามอินทรา"
       ],
       "brands": 13,
-      "totalBrands": 179,
-      "listings": 14,
-      "totalListings": 573
+      "totalBrands": 435,
+      "listings": 15,
+      "totalListings": 883
     },
     "camera": "city preset (pitch 56, bearing 28) framing the three, the bottom edge above the legend (pitchedPadding)"
   },
@@ -139,11 +139,11 @@
   },
   "venueLinks": {
     "rule": "by venue id, only where the research register records the link as confirmed; never a candidate, never a name",
-    "listings": 114,
-    "passTheCountRule": 98,
-    "confirmedByTheReviewOfPublicTenantRosters": 1,
+    "listings": 117,
+    "passTheCountRule": 101,
+    "confirmedByTheReviewOfPublicTenantRosters": 4,
     "onTheVenuesReferencePoint": 78,
-    "venues": 85
+    "venues": 87
   },
   "changes": {
     "from": "0.2.1",
@@ -162,52 +162,52 @@
     "master": {
       "title": "CityMETER Pet Thailand — Research Master",
       "tab": "02_STORES",
-      "exportSha256": "4d936ef44c1344288d94b93b9d406c0c5dac3ded35f68a34f6a47673a5507478",
-      "exportedOn": "2026-12-25",
-      "rows": 573
+      "exportSha256": "e1680fd00184e4471ed2ea043f2fc04b0d00f074a2f7e8430e04606535ee7610",
+      "exportedOn": "2027-01-01",
+      "rows": 883
     },
     "countRule": {
       "th": "นับหนึ่งรายการต่อร้านหรือสถานบริการสัตว์เลี้ยงที่แหล่งยังระบุ ทั้งร้านสินค้า โรงพยาบาลและคลินิกสัตว์ อาบน้ำตัดขน และฝากเลี้ยง ที่ระบุจังหวัดได้ ร้านที่ติดหลายป้ายนับครั้งเดียว",
       "en": "One count per pet store or service a source still lists — retail, animal hospitals and clinics, grooming and boarding — with a province; a place under several brands is counted once."
     },
     "files": {
-      "data/shops.json": "2890505f0c8541bca448c2b4758ff361feb511266e4817391d6addc68cf1f935",
-      "data/neighborhoods.geojson": "5710054c8d9d9724b4ba763494eac235fa6ec040877bbf92097f70be7eb004b2",
-      "data/provinces.geojson": "136ca280e53e42bd6b2bf97ef927f52952c6b7e1fe2c97560d46d94c942562b4",
-      "data/venue-buildings.geojson": "c098c1d2a6d92cb8731af5334f36190949ef847e54b970cde0429b7be92114a1",
-      "data/brand-logos.json": "a4073ebb800125b3206038d3e02b3d44b8caf0b155dbad1b8d0e8dc23e8e38d1",
+      "data/shops.json": "6d7ab6aa14fd4cca1221729d493336610d7eebeb1dd47f2ac8f72f0a827105ac",
+      "data/neighborhoods.geojson": "8f3a60708f6d278a7a6efd97c2dec564d1d046a556f67893deefe20706a140ee",
+      "data/provinces.geojson": "c53957d13d552570f7331b2c7cc0943a9dbba20f9555aa31e0ff2239dcbdc6b9",
+      "data/venue-buildings.geojson": "080391e0f588a7e31171031dbdf413e1b038c99c1f9031cbeb73dbbbf3287055",
+      "data/brand-logos.json": "c8108364c4a2e4c29efc626aad7c4c12233dba1de0f9b21543ba24b4aece00e7",
       "data/venue-logos.json": "a3c212baf1d868d3b464f7c23fa1eb8bb84d301e6c0429c95bcf6c1f046fbc45",
       "assets/brand-logos.svg": "0def9a5dcdb68c820c1ca6e83b9df2e64face7fbdef751ae978d6911255f1a62",
       "assets/venue-logos.svg": "547b1bd1c64bd897d64ce9cca23864a55373e2341da4aca1157605af62b4ca4b",
-      "assets/brand-logos-manifest.json": "e87dd99d7edfebfc6a7c34366331a84f7754b0ad217858ba15240438c074cace"
+      "assets/brand-logos-manifest.json": "387568d7b4bdafa1cdfc9f4e6f4773f5d08e9130057724819c612458e5419e9e"
     },
     "counts": {
-      "records": 573,
-      "listed": 360,
-      "waiting": 213,
-      "withProvince": 530,
+      "records": 883,
+      "listed": 492,
+      "waiting": 391,
+      "withProvince": 824,
       "outOfTotals": 0,
-      "placed": 177,
+      "placed": 461,
       "placedBy": {
-        "own": 64,
-        "host": 32,
+        "own": 324,
+        "host": 56,
         "venue": 78,
         "unverified": 3
       },
-      "brands": 179,
-      "listedBrands": 122,
-      "provinces": 28,
-      "venues": 85,
-      "neighbourhoods": 39,
-      "inNeighbourhoods": 65,
+      "brands": 435,
+      "listedBrands": 241,
+      "provinces": 51,
+      "venues": 87,
+      "neighbourhoods": 97,
+      "inNeighbourhoods": 146,
       "segments": {
-        "retail": 315,
-        "care": 72,
-        "vet": 173,
+        "vet": 334,
+        "retail": 435,
+        "care": 101,
         "places": 13
       },
       "review": {
-        "held": 198,
+        "held": 376,
         "scope": 11,
         "closed": 3,
         "planned": 1
@@ -220,9 +220,9 @@
     },
     "checkedRange": [
       "2026-11-04",
-      "2026-11-04"
+      "2026-12-31"
     ],
-    "exportedOn": "2026-12-25"
+    "exportedOn": "2027-01-01"
   },
   "areaContext": {
     "measure": "population",
