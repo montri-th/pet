@@ -20,7 +20,7 @@
   }
  ],
  "coverage": {
-  "brandsOnPage": 179,
+  "brandsOnPage": 435,
   "brandsInRegisterTab": 179,
   "marksShown": 160,
   "ownMark": 140,
@@ -34,7 +34,7 @@
    "no_file_in_register": 15,
    "picture_shows_contact": 4
   },
-  "brandsWithoutRegisterRow": 0,
+  "brandsWithoutRegisterRow": 256,
   "registerBrandsWithoutListing": 67,
   "sourceLinksWithheld": {
    "account_handle": 2,
